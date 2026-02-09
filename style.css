@@ -1,0 +1,56 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #111;
+  color: #ddd;
+}
+#app {
+  display: flex;
+  height: 100vh;
+}
+#sidebar {
+  width: 260px;
+  padding: 16px;
+  background: #0f0f0f;
+  border-right: 1px solid #222;
+  box-sizing: border-box;
+}
+#sidebar h2 { margin-top: 0; }
+#sidebar label { display:block; margin-top: 12px; font-size: 12px; }
+#sidebar input, #sidebar select, #sidebar button {
+  width: 100%;
+  margin-top: 6px;
+}
+#main {
+  flex: 1;
+  padding: 16px;
+  box-sizing: border-box;
+}
+#preview {
+  height: 40px;
+  border-radius: 6px;
+  margin-bottom: 16px;
+}
+#blocks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.block {
+  width: 64px;
+  height: 64px;
+  background-size: cover;
+  image-rendering: pixelated;
+  border: 1px solid #222;
+}
+
+.block-wrapper {
+  text-align: center;
+  width: 72px;
+}
+.block-name {
+  font-size: 11px;
+  margin-top: 4px;
+  color: #aaa;
+  word-break: break-all;
+}
